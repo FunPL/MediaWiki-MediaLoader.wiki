@@ -1,3 +1,3 @@
-Welcome to the MediaWiki-MediaLoader wiki!
+Welcome to the MediaLoader wiki!
 
 Check out the pages to find what you need!
