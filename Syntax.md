@@ -1,0 +1,1 @@
+After installation check out Special:MediaLoaderSyntax on your wiki!
