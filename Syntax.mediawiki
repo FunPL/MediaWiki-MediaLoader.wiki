@@ -1,5 +1,8 @@
  <nowiki><media>File:example.png</media></nowiki>
 
+==NOTE==
+Groups currently do nothing so don't bother
+
 <h2>Parameters</h2>
 		
 <h3>For all</h3>
