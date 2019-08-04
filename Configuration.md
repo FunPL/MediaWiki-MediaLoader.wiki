@@ -1,6 +1,1 @@
-# Optional settings
-Setting = Default value
-## Text for "Load media" buttons
-`$wgMediaLoaderLoadText = "Load ";`
-
-`$wgMediaLoaderUnloadText = "Unload ";`
+[Configuration parameters](https://www.mediawiki.org/wiki/Extension:MediaLoader#Configuration_parameter)
